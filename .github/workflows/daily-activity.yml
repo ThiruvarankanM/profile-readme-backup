@@ -1,0 +1,31 @@
+name: Daily Activity
+
+on:
+  schedule:
+    - cron: "47 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Colombo
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Add and remove readme_version2.md
+        run: |
+          git config user.name "ThiruvarankanM"
+          git config user.email "199124795+ThiruvarankanM@users.noreply.github.com"
+
+          echo "Snapshot: $(date '+%Y-%m-%d %H:%M:%S %Z')" > readme_version2.md
+          git add readme_version2.md
+          git commit -m "Add readme_version2.md"
+
+          git rm -q readme_version2.md
+          git commit -m "Remove readme_version2.md"
+
+          git push
