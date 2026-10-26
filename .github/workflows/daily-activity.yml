@@ -16,16 +16,20 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Add and remove readme_version2.md
+      - name: Add today's entry to LOG.md
         run: |
           git config user.name "ThiruvarankanM"
           git config user.email "199124795+ThiruvarankanM@users.noreply.github.com"
 
-          echo "Snapshot: $(date '+%Y-%m-%d %H:%M:%S %Z')" > readme_version2.md
-          git add readme_version2.md
-          git commit -m "Add readme_version2.md"
+          LOG=daily/LOG.md
+          [ -f "$LOG" ] || printf "# Daily Log\n\nOne thought and one small action for each day.\n" > "$LOG"
 
-          git rm -q readme_version2.md
-          git commit -m "Remove readme_version2.md"
+          n=$(grep -c '^### ' "$LOG" || true)
+          total=$(grep -c . daily/thoughts.txt)
+          IFS='|' read -r theme thought action <<< "$(sed -n "$(( n % total + 1 ))p" daily/thoughts.txt)"
 
+          printf "\n### %s\n**%s** — %s\n\n> **Today:** %s\n" "$(date '+%Y-%m-%d · %A')" "$theme" "$thought" "$action" >> "$LOG"
+
+          git add "$LOG"
+          git commit -m "Daily log: $(date +%Y-%m-%d)"
           git push
