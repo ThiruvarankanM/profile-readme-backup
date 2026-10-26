@@ -132,3 +132,234 @@ Focus|Finish strong. How you end the day shapes how you start the next.|Spend th
 Growth|You don't rise to the level of your goals. You fall to the level of your systems.|Improve one small system you use daily.
 Work|Quality is not an act. It's a habit.|Hold today's work to a slightly higher standard than yesterday.
 Mindset|Every day is a fresh start. Yesterday doesn't get a vote.|Start today clean. Whatever happened yesterday is done.
+Career|Your job title is temporary. Your skills and reputation travel with you.|Write down 3 skills you want to be known for in 2 years.
+Creativity|Ideas come from collecting. Read widely, observe closely, connect freely.|Write down 3 interesting things you noticed today.
+Life|A good day is usually made of simple things done well.|Plan one simple thing that would make today feel good.
+Focus|If everything is a priority, nothing is.|Rank today's tasks. Only the top one matters until it's done.
+Growth|Ask "what would make this 10% better?" It's easier than chasing perfect.|Improve one piece of your work by 10%.
+Work|A good handover note saves someone hours.|Leave clear notes on anything someone else might pick up.
+Mindset|You can be a work in progress and still be proud of yourself.|Say one kind thing to yourself today. Mean it.
+Health|Strength training isn't just for looks. It keeps your body working for decades.|Do 20 squats or push-ups today.
+Money|Price is what you pay. Value is what you get.|Before your next purchase, ask: "Is this worth the hours I worked for it?"
+People|People forget what you said but remember how you made them feel.|Make one person feel heard today.
+Career|Make your manager's job easier and you become hard to replace.|Ask your lead: "What would help you most this week?"
+Creativity|Constraints spark creativity. A blank page is harder than a small box.|Give yourself a tight limit on one task: 30 minutes or 100 words.
+Life|Your mornings shape your days. Your days shape your life.|Protect the first 30 minutes of your morning from your phone.
+Focus|Distraction is often avoidance in disguise. Ask what you're avoiding.|When you reach for your phone today, ask: "What am I avoiding?"
+Growth|Copy the habits of people you admire, not their highlights.|Pick one habit from someone you admire and try it today.
+Work|Before writing code, write the plan. Ten minutes of thinking saves hours of rework.|Sketch your approach on paper before starting today's task.
+Mindset|Perfectionism is fear wearing nice clothes.|Ship something at 80% today.
+Health|Your gut and your mood talk to each other. Eat real food.|Add one fruit or vegetable to every meal today.
+Money|Save first, spend what's left, not the other way around.|Move a small amount to savings before spending anything today.
+People|A short "thank you" message can make someone's whole week.|Send a thank-you message to someone who helped you this month.
+Career|Don't wait for permission to lead. Lead the task in front of you.|Take initiative on one thing nobody owns yet.
+Creativity|Your first idea is rarely your best. Push for the third or fourth.|Brainstorm 5 solutions before choosing one.
+Life|Slow down. Not everything urgent is important.|Do one thing today at a calm, unhurried pace.
+Focus|Your best hours are worth protecting like a meeting with your CEO.|Block your peak focus time on your calendar.
+Growth|The feedback you resist most is often the one you need most.|Revisit a piece of feedback that annoyed you. Is any of it true?
+Work|Test the boring cases. Bugs love edge cases nobody checked.|Check one edge case in something you built.
+Mindset|What you focus on grows. Feed the right thoughts.|Spend 2 minutes thinking about what's going right.
+Health|Cold water on your face resets your alertness in seconds.|When you feel sluggish today, splash cold water on your face.
+Money|A budget isn't a cage. It's a plan for where your money goes.|Set one spending limit for this week.
+People|Small talk opens the door to deep talk. Don't skip it.|Start a light conversation with someone you don't usually talk to.
+Career|Keep a "wins" file. You'll need it for reviews, interviews and bad days.|Add one recent accomplishment to a wins list.
+Creativity|Boredom is where ideas are born. Let yourself be bored sometimes.|Spend 10 minutes doing nothing. No phone, no music.
+Life|You won't remember most busy days. Make some days memorable.|Do one thing today that's different from your normal routine.
+Focus|Work expands to fill the time you give it. Set tighter limits.|Give your next task half the time you'd normally give it.
+Growth|Learn in public and you'll learn twice: once doing, once explaining.|Post or share one thing you're learning right now.
+Work|Make it work, make it right, make it fast. In that order.|Focus today on getting it working first.
+Mindset|Struggle means you're at the edge of your ability. That's where growth happens.|When something feels hard today, remind yourself: this is growth.
+Health|Long sitting shortens your hip muscles. Stand and stretch them daily.|Do a 1-minute hip stretch on each side.
+Money|Wealth is what you don't see: money saved, not money spent.|Note one thing you chose not to buy this week.
+People|Assume good intent. Most people are doing their best with what they know.|Give someone the benefit of the doubt today.
+Career|Learn the business, not just your tasks. Context makes you valuable.|Learn one thing about how your company or project makes money.
+Creativity|Steal like an artist: mix ideas from different fields.|Apply one idea from a different field to your work.
+Life|Home is where you recharge. Keep it a place you want to return to.|Tidy one small area of your home.
+Focus|Write the next action, not just the goal. "Finish project" isn't a task.|Break your big goal into one clear next action.
+Growth|You're one book, one course, one conversation away from a new direction.|Sign up for or start one learning resource.
+Work|Code is read far more than it's written. Write for the reader.|Rename one confusing variable or function today.
+Mindset|Don't let a bad hour turn into a bad day.|If something goes wrong, reset with a short walk.
+Health|Breakfast with protein keeps your focus steady until lunch.|Eat protein at breakfast tomorrow.
+Money|Learn how taxes work for you. Ignorance is expensive.|Spend 15 minutes understanding one tax rule that affects you.
+People|Introduce people who should know each other. Connectors win.|Connect two people who could help each other.
+Career|The best time to look for opportunities is when you don't need one.|Update your CV or LinkedIn with one recent achievement.
+Creativity|Done is a creative act too. Finished beats brilliant-but-unfinished.|Finish one creative thing, however small.
+Life|Make time for play. Adults need it too.|Do one thing purely for fun today.
+Focus|Noise-cancelling isn't just for ears. Cancel mental noise by writing it down.|Do a 5-minute brain dump of everything on your mind.
+Growth|Measure what matters to you. What gets tracked gets improved.|Pick one habit and track it for the next week.
+Work|Small pull requests get reviewed fast. Big ones get rubber-stamped or ignored.|Break your current work into a smaller, reviewable chunk.
+Mindset|You don't have to see the whole staircase. Just take the first step.|Take the first step on something uncertain.
+Health|Your eyes need distance. Look outside, not just at screens.|Spend 5 minutes looking at something far away.
+Money|Don't put all your eggs in one basket. Diversify income and investments.|Think of one small second income or skill you could build.
+People|Respect people's time. Be brief, be clear, be gone.|Make your next message short and clear.
+Career|Your network is built before you need it, not when you need it.|Reconnect with one former colleague.
+Creativity|Keep an idea notebook. Ideas leave as fast as they arrive.|Write down every idea you have today, even silly ones.
+Life|Spend time in nature. It resets the mind like nothing else.|Spend 15 minutes outside near trees, water or sky.
+Focus|Start your day with your hardest task, while willpower is full.|Do your hardest task first today.
+Growth|Don't just finish courses. Apply one thing from each.|Use one thing you learned recently in real work.
+Work|Write tests for the bug before you fix it. Then it never comes back.|Next bug you fix, add a test for it.
+Mindset|Envy is a signal of what you want. Use it as a map, not a weight.|Notice who you envy. What does that tell you about your goals?
+Health|Caffeine after 2 PM can quietly ruin your sleep.|Have your last coffee before 2 PM today.
+Money|Impulse buys feel good for minutes. Savings feel good for years.|Remove one shopping app from your phone.
+People|Celebrate birthdays and small milestones. They matter to people.|Note one upcoming birthday and plan a message.
+Career|Ask for what you want. Raises, roles and projects rarely arrive unasked.|Write down one thing you want at work and who to ask.
+Creativity|Change your environment to change your thinking.|Work from a different spot today.
+Life|Say yes to adventures, no to obligations that drain you.|Decline one thing that drains you without adding value.
+Focus|Notifications are other people's priorities interrupting yours.|Turn off all non-essential notifications today.
+Growth|Every hard bug you solve makes you a better engineer. Embrace them.|Spend focused time on the hardest problem in front of you.
+Work|Clarify before you build. Wrong requirements waste the most time.|Confirm what "done" means for your current task.
+Mindset|Be patient with your progress. Oak trees grow slowly.|Notice one way you've grown slowly but surely.
+Health|Even 10 minutes of exercise beats zero.|Do 10 minutes of any exercise today.
+Money|Invest in things that pay you back: skills, health, tools you use daily.|Upgrade one tool you use every day, if it saves real time.
+People|Give feedback in private, praise in public.|Praise someone's work where others can see it.
+Career|Be known for one thing first. Range comes later.|Spend time on the skill you most want to be known for.
+Creativity|Collaboration multiplies ideas. Two minds see more than one.|Brainstorm an idea with someone else today.
+Life|Your relationships are your real wealth.|Spend quality time with family or friends today.
+Focus|Single screen, single task. Extra screens can mean extra distractions.|Work with one window full-screen for an hour.
+Growth|You learn more from building one real project than from 10 tutorials.|Work on a real project, not a tutorial, today.
+Work|Logs and error messages are love letters to your future self.|Add one helpful log or error message to your code.
+Mindset|What others think of you is mostly none of your business.|Do one thing today without worrying how it looks.
+Health|Tension hides in your shoulders and jaw. Relax them.|Drop your shoulders and unclench your jaw right now.
+Money|Rich is having enough and wanting less.|Write down what "enough" means to you.
+People|Be generous with knowledge. Sharing makes you stronger, not weaker.|Share a useful tip or resource with your team.
+Career|Your reputation arrives in rooms before you do.|Do one thing today you'd be proud to be known for.
+Creativity|Walks, showers and naps solve problems your desk can't.|Step away from a stuck problem and let your mind wander.
+Life|Gratitude for small things makes ordinary days feel rich.|Notice 3 small things that went well today.
+Focus|Decide once. Repeated decisions drain energy. Create defaults.|Create one default: a fixed lunch, a fixed start time, a fixed routine.
+Growth|Read the docs. Most answers are already written down.|Read the official docs for one tool you use daily.
+Work|Version control is your time machine. Commit often, with clear messages.|Write clear commit messages today.
+Mindset|Regret of not trying lasts longer than the pain of failing.|Try one thing you'd regret not trying.
+Health|A short nap of 15 to 20 minutes can restore focus without grogginess.|If you're drained after lunch, try a 15-minute nap.
+Money|Read one money book. Financial basics last a lifetime.|Read 10 pages about personal finance.
+People|Remember: everyone you meet knows something you don't.|Ask someone to teach you something they know well.
+Career|Volunteer for the project nobody wants. That's where you get noticed.|Offer to take on one unpopular but important task.
+Creativity|Draw it. Diagrams make complex ideas simple.|Draw a diagram of something you're working on.
+Life|Unplug once a week. The world will wait.|Plan a few phone-free hours this weekend.
+Focus|The mind loves closure. Unfinished tasks keep buzzing in your head.|Finish or schedule every open task on your mind.
+Growth|Pair with someone more experienced. Watching how they think is gold.|Pair up with someone on a task today.
+Work|Automate deploys, tests and formatting. Humans are for judgment.|Automate one manual step in your workflow.
+Mindset|You're allowed to rest without guilt.|Take one guilt-free break today.
+Health|Your heart loves walking. 8,000 steps a day is a strong target.|Check your step count tonight.
+Money|Pay off high-interest debt first. It's a guaranteed return.|List any debts and their interest rates.
+People|Be curious about people. Everyone has a story.|Ask someone: "What are you excited about lately?"
+Career|Learn to write well. It's the most underrated career skill.|Rewrite one message or doc to be clearer and shorter.
+Creativity|Remix your old work. Past ideas can spark new ones.|Revisit an old project and find one idea worth reviving.
+Life|Do the hard conversations early. They only get harder.|Have one conversation you've been avoiding.
+Focus|Plan with your energy, not just your calendar.|Put creative work in high-energy time and admin in low-energy time.
+Growth|Mastery is doing basic things exceptionally well, repeatedly.|Do a basic task with extra care today.
+Work|Know when to stop optimizing. Good enough often is.|Stop polishing one thing that's already good enough.
+Mindset|Stress is a sign you care. Channel it into action.|Turn one worry into a specific next step.
+Health|Too much sitting is the new smoking. Stand up often.|Stand during one call or meeting today.
+Money|Automate savings. What you don't see, you don't spend.|Set up one automatic transfer to savings.
+People|Return favours. Reciprocity builds strong teams.|Help someone who helped you before.
+Career|Mentors guide, sponsors open doors. Find both.|Think of someone who could vouch for your work. Stay in touch.
+Creativity|Quantity leads to quality. Make lots of things.|Make 3 quick versions of something instead of one perfect one.
+Life|Travel, even nearby, opens your eyes.|Visit somewhere new in your area this month.
+Focus|Use a timer. Time-boxing turns open-ended work into a game.|Work in 25-minute sprints with 5-minute breaks today.
+Growth|Write a weekly "what I learned" note. It turns weeks into lessons.|Write 3 things you learned this week.
+Work|Be careful with "quick fixes". They become permanent.|If you add a quick fix today, also note how to do it properly.
+Mindset|Courage isn't the absence of fear. It's acting anyway.|Act on one thing despite feeling nervous.
+Health|Hunger and thirst often feel alike. Drink first, then decide.|When you feel snacky today, drink water first.
+Money|Big purchases deserve a cooling-off period.|Add any big wish to a list and wait 30 days.
+People|Ask for advice, not favours. People love to share what they know.|Ask someone for advice on a challenge you're facing.
+Career|Track the impact of your work, not just the tasks. Impact gets promoted.|Write down the impact of one thing you did recently.
+Creativity|Limits on tools spark new approaches. Try doing it differently.|Solve today's problem using a different approach than usual.
+Life|Don't trade your health for wealth. You'll spend wealth to get health back.|Make one choice today that puts your health first.
+Focus|Each "quick check" costs you about 20 minutes of deep focus.|Count how many times you check your phone this morning.
+Growth|Find your learning style and lean into it.|Try learning something today through video, text or doing. Notice what works.
+Work|Communicate early when things slip. Surprises destroy trust.|If a deadline is at risk, tell people today.
+Mindset|Comparison is natural. Choose to compare for learning, not for judging.|Learn one thing from someone you compare yourself to.
+Health|Good sleep starts in the morning: light, movement and a fixed wake time.|Wake up at the same time tomorrow as today.
+Money|Know the difference between assets and liabilities.|List what you own that earns money vs. costs money.
+People|Have one person you can be fully honest with. Everyone needs one.|Talk honestly with someone you trust today.
+Career|Interview for jobs occasionally, even when happy. Know your market value.|Look at one job post in your field to see what's in demand.
+Creativity|Inspiration is lovely, but habits make art.|Spend 15 minutes on a creative habit.
+Life|A tidy space makes a calmer mind.|Spend 10 minutes decluttering.
+Focus|Doing less, better, is a strategy.|Remove one task from your list entirely.
+Growth|Discomfort today becomes competence tomorrow.|Do one task you find uncomfortable.
+Work|Name things well. Good names are half the documentation.|Improve one name in your code or files.
+Mindset|Choose progress over perfection, every single day.|Make visible progress on one thing, imperfectly.
+Health|Your posture at the desk affects your back for life.|Adjust your chair and screen height today.
+Money|Your income is not your wealth. Your savings rate is.|Raise your savings rate by 1% this month.
+People|Listen more than you speak in meetings. You'll notice what others miss.|In your next meeting, speak last.
+Career|Skills compound. What you learn this year earns for decades.|Invest one hour this week in a career skill.
+Creativity|Seek feedback early on creative work. It's cheaper to change early.|Share a rough idea with someone and ask what they think.
+Life|Celebrate the people around you while they're here.|Tell someone you appreciate them today.
+Focus|Your to-do list is a menu, not a mandate. Choose wisely.|Choose only 3 tasks to finish today.
+Growth|Be a beginner at something. It keeps you humble and curious.|Try a new skill or hobby as a complete beginner.
+Work|Every meeting should end with clear next steps and owners.|End your next meeting by confirming who does what.
+Mindset|Tough times don't last. Resilient people do.|Remind yourself of a hard time that eventually passed.
+Health|A walk after meals helps digestion and energy.|Take a 10-minute walk after a meal today.
+Money|Don't invest in what you don't understand.|Learn how one investment you hold actually works.
+People|Your team's success is your success. Lift others.|Unblock a teammate today.
+Career|Get good at estimating. Reliable people get trusted with more.|Track how long one task really takes vs. your estimate.
+Creativity|Write badly first. Edit later. Separate creating from judging.|Write a rough draft without editing as you go.
+Life|Find meaning in your work, or bring meaning to it.|Write one way your work helps someone.
+Focus|Prepare your workspace the night before. Remove morning friction.|Set up your desk for tomorrow before you finish today.
+Growth|The best investment is in yourself. It can't be taken away.|Spend money or time on one thing that grows you.
+Work|Don't repeat yourself in code or in effort. Reuse what works.|Reuse something you or a teammate already built.
+Mindset|Kindness to yourself isn't weakness. It's fuel to keep going.|Forgive yourself for one recent mistake.
+Health|Breaks for your eyes, back and mind make long days possible.|Take a 5-minute break every hour today.
+Money|Teach someone what you know about money. You'll understand it better.|Share one money lesson with a friend or family member.
+People|Good teams argue about ideas and then commit together.|Share your honest view in your next discussion, then support the decision.
+Career|Write down where you want to be in 5 years. Then work backwards.|Write a 5-year goal and one step toward it.
+Creativity|Play is research. Experiment without needing results.|Try one experiment just to see what happens.
+Life|Simple routines create a stable, calm life.|Keep one simple routine today: same wake, meal or walk time.
+Focus|When stuck, change the scale: zoom in on details or zoom out to the big picture.|If stuck today, zoom in or out on the problem.
+Growth|Review your goals monthly. Goals you don't see, you forget.|Read through your goals for this month.
+Work|Respect the codebase you inherit. Someone made those choices for reasons.|Before changing old code, find out why it's written that way.
+Mindset|Results lag behind effort. Keep going when you can't see them yet.|Keep going on one thing that hasn't paid off yet.
+Health|Mental breaks matter as much as physical ones.|Take 5 minutes to just breathe and do nothing.
+Money|Spend on what you love, cut ruthlessly on what you don't.|Identify one expense you don't value and cut it.
+People|Make people feel safe to speak up. The best ideas often come quietly.|Ask the quietest person in a meeting for their view.
+Career|Promotions follow impact, visibility and trust. Build all three.|Share an update on your work with your team.
+Creativity|Your unique mix of interests is your edge. Combine them.|Write down 3 interests and one way to combine them.
+Life|Your health, relationships and peace of mind are the real goals.|Do one thing today for each: health, people, peace.
+Focus|Every yes is a no to something else. Choose your yeses carefully.|Before agreeing to anything today, ask what it costs.
+Growth|Stay hungry, stay humble. There's always more to learn.|Learn one new thing from someone junior to you.
+Work|Make your work easy to review. Clear context gets faster approval.|Add a clear description to your next PR or update.
+Mindset|Your attitude is the one thing nobody can take from you.|Choose a positive attitude for one tough moment today.
+Health|Your body is the only place you have to live. Take care of it.|Do one kind thing for your body today.
+Money|Financial freedom is built quietly, one decision at a time.|Make one smart money decision today.
+People|Trust is built in drops and lost in buckets.|Keep one promise to a teammate today.
+Career|Stay curious about new tools, but master the ones you use.|Learn one advanced feature of a tool you use daily.
+Creativity|Finish what you start. A finished small thing beats ten big starts.|Complete one project you started and paused.
+Life|Live by your values, not by others' expectations.|Write your top 3 values. Check if today matched them.
+Focus|Review your day: what helped focus, what hurt it?|Note one thing that helped and one that hurt your focus today.
+Growth|Small daily improvements are the secret to big results.|Improve one small thing by 1% today.
+Work|Your future teammates will read your code. Be kind to them.|Leave one helpful comment in tricky code.
+Mindset|Hard choices, easy life. Easy choices, hard life.|Make one hard but right choice today.
+Health|Breathing fresh air clears foggy thinking.|Open a window or step outside for 5 minutes.
+Money|Plan for retirement early. Time is the biggest multiplier.|Check if you have any long-term savings plan started.
+People|Encouragement is fuel. Give it freely.|Encourage someone who's working on something hard.
+Career|Doing great work quietly isn't enough. Share it.|Share one thing you've built or learned.
+Creativity|Look at familiar things with fresh eyes.|Find one new detail in something you see every day.
+Life|You only get this day once. Live it on purpose.|Decide the one thing that would make today meaningful.
+Focus|Distractions are cheapest to block before they arrive.|Set up a focus mode on your devices.
+Growth|Grit beats talent when talent doesn't work hard.|Push 10 minutes longer on a hard task.
+Work|Take pride in your craft, even in small tasks.|Do one small task with full attention and care.
+Mindset|Your inner voice matters. Speak to yourself like a good coach.|Replace one harsh self-thought with a coaching one.
+Health|Consistency beats intensity in fitness too.|Do the same small exercise today and tomorrow.
+Money|Avoid debt for things that lose value.|Think twice before buying anything on credit.
+People|Be the energy you want to be around.|Bring positive energy into one interaction today.
+Career|Learn from every job, even the ones you don't love.|Write one lesson from your current or past job.
+Creativity|Make something for yourself, not for an audience.|Create something today just for you.
+Life|Sometimes the most productive thing you can do is rest.|Allow yourself a real rest today.
+Focus|A clear mind starts with a clear plan.|Spend 5 minutes planning before you start today.
+Growth|You are capable of more than you think.|Set a goal slightly beyond what feels comfortable.
+Work|A good question is often more valuable than a quick answer.|Ask one thoughtful question in your work today.
+Mindset|One year from now, you'll wish you started today.|Start one thing you'll thank yourself for in a year.
+Focus|Clarity comes from action, not overthinking.|Stop planning one thing and just start it.
+Growth|Your comfort zone is a nice place, but nothing grows there.|Say yes to one stretch opportunity.
+Work|Fix the root cause, not just the symptom.|For your next problem, ask "why" five times.
+Mindset|Doubt kills more dreams than failure ever will.|Act on one idea before doubt talks you out of it.
+Health|A healthy morning routine is a gift you give yourself daily.|Add one healthy step to your morning tomorrow.
+Money|Know where every rupee goes. Awareness is the first step to control.|Review last month's spending categories.
+People|Make time for people who make time for you.|Reply warmly to someone who always shows up for you.
+Career|Be easy to work with. It matters as much as being good.|Make one teammate's day easier.
+Creativity|Copy first, then create. Imitation is how every master learned.|Recreate something you admire to learn how it was made.
+Life|Happiness is often found in the present moment, not the next goal.|Spend 5 minutes fully present, no planning, no scrolling.
+Focus|Fewer goals, done fully, beat many goals half-done.|Drop or pause one goal so others can get your full energy.
+Growth|Look back to see how far you've come. Look ahead to see how far you can go.|Read your oldest LOG.md entries and see how you've grown.
+Work|Great work is many small things done right.|Get the small details right in today's task.
+Mindset|A year of daily steps changes everything. You just did it.|Celebrate a year of showing up. Then set your next year's goal.
