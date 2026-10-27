@@ -6,3 +6,8 @@ One thought and one small action for each day.
 **Focus** — You don't need more time. You need fewer things fighting for the time you have.
 
 > **Today:** Pick the one task that would make today a win. Do it before opening chat.
+
+### 2026-10-27 · Tuesday
+**Growth** — Skill is just boredom you pushed through. The people who look talented simply stayed longer.
+
+> **Today:** Spend 20 minutes on the part of your work you usually avoid.
