@@ -11,3 +11,8 @@ One thought and one small action for each day.
 **Growth** — Skill is just boredom you pushed through. The people who look talented simply stayed longer.
 
 > **Today:** Spend 20 minutes on the part of your work you usually avoid.
+
+### 2026-10-28 · Wednesday
+**Work** — Done and shipped beats perfect and stuck in your head.
+
+> **Today:** Finish one half-done thing today, even if it's small.
