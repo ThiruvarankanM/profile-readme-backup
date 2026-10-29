@@ -16,3 +16,8 @@ One thought and one small action for each day.
 **Work** — Done and shipped beats perfect and stuck in your head.
 
 > **Today:** Finish one half-done thing today, even if it's small.
+
+### 2026-10-29 · Thursday
+**Mindset** — Feeling unready is normal. Almost everyone starts before they feel ready.
+
+> **Today:** Start the thing you've been "preparing" for.
