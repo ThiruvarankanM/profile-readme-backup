@@ -21,3 +21,8 @@ One thought and one small action for each day.
 **Mindset** — Feeling unready is normal. Almost everyone starts before they feel ready.
 
 > **Today:** Start the thing you've been "preparing" for.
+
+### 2026-10-30 · Friday
+**Health** — Your brain runs on sleep, water and movement. No productivity trick replaces them.
+
+> **Today:** Drink a full glass of water now. Take a 10-minute walk later.
