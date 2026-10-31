@@ -26,3 +26,8 @@ One thought and one small action for each day.
 **Health** — Your brain runs on sleep, water and movement. No productivity trick replaces them.
 
 > **Today:** Drink a full glass of water now. Take a 10-minute walk later.
+
+### 2026-10-31 · Saturday
+**People** — Most doors open through people, not applications.
+
+> **Today:** Send one genuine message to someone you respect.
