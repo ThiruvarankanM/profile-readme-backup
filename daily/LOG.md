@@ -31,3 +31,8 @@ One thought and one small action for each day.
 **People** — Most doors open through people, not applications.
 
 > **Today:** Send one genuine message to someone you respect.
+
+### 2026-11-01 · Sunday
+**Focus** — Multitasking feels busy, but it's just switching fast and finishing slow.
+
+> **Today:** Work in one 45-minute block with all notifications off.
