@@ -36,3 +36,8 @@ One thought and one small action for each day.
 **Focus** — Multitasking feels busy, but it's just switching fast and finishing slow.
 
 > **Today:** Work in one 45-minute block with all notifications off.
+
+### 2026-11-02 · Monday
+**Growth** — If you only learn when it's easy, you'll only grow when it's easy.
+
+> **Today:** Read something slightly above your current level.
