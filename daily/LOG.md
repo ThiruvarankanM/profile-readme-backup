@@ -41,3 +41,8 @@ One thought and one small action for each day.
 **Growth** — If you only learn when it's easy, you'll only grow when it's easy.
 
 > **Today:** Read something slightly above your current level.
+
+### 2026-11-03 · Tuesday
+**Work** — Clear writing is clear thinking. If you can't explain it simply, you don't understand it yet.
+
+> **Today:** Explain today's task in 3 sentences before you start.
