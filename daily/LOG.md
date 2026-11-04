@@ -46,3 +46,8 @@ One thought and one small action for each day.
 **Work** — Clear writing is clear thinking. If you can't explain it simply, you don't understand it yet.
 
 > **Today:** Explain today's task in 3 sentences before you start.
+
+### 2026-11-04 · Wednesday
+**Mindset** — Comparison steals the joy of your own progress. Compare yourself to last month's you.
+
+> **Today:** Write down one thing you can do now that you couldn't 6 months ago.
