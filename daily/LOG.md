@@ -51,3 +51,8 @@ One thought and one small action for each day.
 **Mindset** — Comparison steals the joy of your own progress. Compare yourself to last month's you.
 
 > **Today:** Write down one thing you can do now that you couldn't 6 months ago.
+
+### 2026-11-05 · Thursday
+**Health** — Rest is not a reward for finishing work. It's part of doing good work.
+
+> **Today:** Take a real break today. No phone, just 10 minutes.
