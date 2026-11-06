@@ -56,3 +56,8 @@ One thought and one small action for each day.
 **Health** — Rest is not a reward for finishing work. It's part of doing good work.
 
 > **Today:** Take a real break today. No phone, just 10 minutes.
+
+### 2026-11-06 · Friday
+**Money** — Small amounts saved consistently beat big plans that never start.
+
+> **Today:** Check where your money went this week.
