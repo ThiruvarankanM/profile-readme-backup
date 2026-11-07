@@ -61,3 +61,8 @@ One thought and one small action for each day.
 **Money** — Small amounts saved consistently beat big plans that never start.
 
 > **Today:** Check where your money went this week.
+
+### 2026-11-07 · Saturday
+**Focus** — Your phone is the most expensive thing in your day. It costs attention.
+
+> **Today:** Keep your phone in another room for your first work hour.
