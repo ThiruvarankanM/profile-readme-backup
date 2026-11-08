@@ -66,3 +66,8 @@ One thought and one small action for each day.
 **Focus** — Your phone is the most expensive thing in your day. It costs attention.
 
 > **Today:** Keep your phone in another room for your first work hour.
+
+### 2026-11-08 · Sunday
+**Growth** — Mistakes are tuition. Pay attention so you don't pay twice.
+
+> **Today:** Write down one mistake from this week and what it taught you.
