@@ -71,3 +71,8 @@ One thought and one small action for each day.
 **Growth** — Mistakes are tuition. Pay attention so you don't pay twice.
 
 > **Today:** Write down one mistake from this week and what it taught you.
+
+### 2026-11-09 · Monday
+**Work** — Ask questions early. Being stuck silently for 3 hours helps nobody.
+
+> **Today:** If you're stuck for more than 30 minutes today, ask for help.
