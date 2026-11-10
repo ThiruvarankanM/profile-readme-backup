@@ -76,3 +76,8 @@ One thought and one small action for each day.
 **Work** — Ask questions early. Being stuck silently for 3 hours helps nobody.
 
 > **Today:** If you're stuck for more than 30 minutes today, ask for help.
+
+### 2026-11-10 · Tuesday
+**Mindset** — Discipline is remembering what you want most, not what you want now.
+
+> **Today:** Before one distraction today, ask: "Does this help what I want most?"
