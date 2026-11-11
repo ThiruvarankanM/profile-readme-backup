@@ -81,3 +81,8 @@ One thought and one small action for each day.
 **Mindset** — Discipline is remembering what you want most, not what you want now.
 
 > **Today:** Before one distraction today, ask: "Does this help what I want most?"
+
+### 2026-11-11 · Wednesday
+**People** — Listen to understand, not to reply.
+
+> **Today:** In your next conversation, ask one follow-up question before giving your view.
