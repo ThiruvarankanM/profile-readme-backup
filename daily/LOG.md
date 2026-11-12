@@ -86,3 +86,8 @@ One thought and one small action for each day.
 **People** — Listen to understand, not to reply.
 
 > **Today:** In your next conversation, ask one follow-up question before giving your view.
+
+### 2026-11-12 · Thursday
+**Health** — Posture is mood. Sit up and breathe deeply. Your mind follows your body.
+
+> **Today:** Fix your posture and take 5 slow breaths right now.
