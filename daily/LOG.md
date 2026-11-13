@@ -91,3 +91,8 @@ One thought and one small action for each day.
 **Health** — Posture is mood. Sit up and breathe deeply. Your mind follows your body.
 
 > **Today:** Fix your posture and take 5 slow breaths right now.
+
+### 2026-11-13 · Friday
+**Focus** — Starting is the hardest part. Make the first step tiny.
+
+> **Today:** Commit to just 5 minutes on the hard task. Usually you'll continue.
