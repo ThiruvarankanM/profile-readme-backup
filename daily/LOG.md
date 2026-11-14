@@ -96,3 +96,8 @@ One thought and one small action for each day.
 **Focus** — Starting is the hardest part. Make the first step tiny.
 
 > **Today:** Commit to just 5 minutes on the hard task. Usually you'll continue.
+
+### 2026-11-14 · Saturday
+**Growth** — Read code written by people better than you. It's free mentorship.
+
+> **Today:** Read one well-written open-source file today.
