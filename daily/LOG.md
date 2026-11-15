@@ -101,3 +101,8 @@ One thought and one small action for each day.
 **Growth** — Read code written by people better than you. It's free mentorship.
 
 > **Today:** Read one well-written open-source file today.
+
+### 2026-11-15 · Sunday
+**Work** — Leave things better than you found them. Small cleanups add up.
+
+> **Today:** Clean up one messy thing: a function, a folder, a doc.
