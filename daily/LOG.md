@@ -106,3 +106,8 @@ One thought and one small action for each day.
 **Work** — Leave things better than you found them. Small cleanups add up.
 
 > **Today:** Clean up one messy thing: a function, a folder, a doc.
+
+### 2026-11-16 · Monday
+**Mindset** — You can't control outcomes. You can control effort and attitude.
+
+> **Today:** Focus today only on what's in your control.
