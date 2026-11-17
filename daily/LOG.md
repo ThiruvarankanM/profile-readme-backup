@@ -111,3 +111,8 @@ One thought and one small action for each day.
 **Mindset** — You can't control outcomes. You can control effort and attitude.
 
 > **Today:** Focus today only on what's in your control.
+
+### 2026-11-17 · Tuesday
+**Money** — Your skills are your biggest asset. Invest in them like you would in savings.
+
+> **Today:** Spend 30 minutes learning something that raises your value.
