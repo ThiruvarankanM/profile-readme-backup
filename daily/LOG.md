@@ -116,3 +116,8 @@ One thought and one small action for each day.
 **Money** — Your skills are your biggest asset. Invest in them like you would in savings.
 
 > **Today:** Spend 30 minutes learning something that raises your value.
+
+### 2026-11-18 · Wednesday
+**People** — Give credit loudly. Take blame quietly.
+
+> **Today:** Publicly thank someone who helped you recently.
