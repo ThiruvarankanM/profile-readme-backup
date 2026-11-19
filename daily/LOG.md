@@ -121,3 +121,8 @@ One thought and one small action for each day.
 **People** — Give credit loudly. Take blame quietly.
 
 > **Today:** Publicly thank someone who helped you recently.
+
+### 2026-11-19 · Thursday
+**Focus** — A clear desk and a clear tab bar make a clear head.
+
+> **Today:** Close every tab you don't need right now.
