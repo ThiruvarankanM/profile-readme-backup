@@ -126,3 +126,8 @@ One thought and one small action for each day.
 **Focus** — A clear desk and a clear tab bar make a clear head.
 
 > **Today:** Close every tab you don't need right now.
+
+### 2026-11-20 · Friday
+**Growth** — Teaching is the fastest way to learn. You find your gaps when you explain.
+
+> **Today:** Explain something you learned this week to someone else.
