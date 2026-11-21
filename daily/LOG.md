@@ -131,3 +131,8 @@ One thought and one small action for each day.
 **Growth** — Teaching is the fastest way to learn. You find your gaps when you explain.
 
 > **Today:** Explain something you learned this week to someone else.
+
+### 2026-11-21 · Saturday
+**Work** — Estimate, then double it. Most things take longer than they seem.
+
+> **Today:** Add buffer time to today's plan.
