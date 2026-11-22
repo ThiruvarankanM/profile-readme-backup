@@ -136,3 +136,8 @@ One thought and one small action for each day.
 **Work** — Estimate, then double it. Most things take longer than they seem.
 
 > **Today:** Add buffer time to today's plan.
+
+### 2026-11-22 · Sunday
+**Mindset** — Bad days are data, not a verdict.
+
+> **Today:** If today goes wrong, write one line on why, then let it go.
