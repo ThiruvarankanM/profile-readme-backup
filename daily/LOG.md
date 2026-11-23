@@ -141,3 +141,8 @@ One thought and one small action for each day.
 **Mindset** — Bad days are data, not a verdict.
 
 > **Today:** If today goes wrong, write one line on why, then let it go.
+
+### 2026-11-23 · Monday
+**Health** — Sitting for hours slowly drains your energy. Move every hour.
+
+> **Today:** Set a reminder to stand and stretch every hour today.
