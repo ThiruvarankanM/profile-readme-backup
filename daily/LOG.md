@@ -146,3 +146,8 @@ One thought and one small action for each day.
 **Health** — Sitting for hours slowly drains your energy. Move every hour.
 
 > **Today:** Set a reminder to stand and stretch every hour today.
+
+### 2026-11-24 · Tuesday
+**People** — Be the person who replies. Reliability is rare and valued.
+
+> **Today:** Reply to the messages you've been putting off.
