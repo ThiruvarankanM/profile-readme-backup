@@ -151,3 +151,8 @@ One thought and one small action for each day.
 **People** — Be the person who replies. Reliability is rare and valued.
 
 > **Today:** Reply to the messages you've been putting off.
+
+### 2026-11-25 · Wednesday
+**Focus** — Say no to good things so you can say yes to great things.
+
+> **Today:** Decline or postpone one thing that doesn't matter.
