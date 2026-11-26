@@ -156,3 +156,8 @@ One thought and one small action for each day.
 **Focus** — Say no to good things so you can say yes to great things.
 
 > **Today:** Decline or postpone one thing that doesn't matter.
+
+### 2026-11-26 · Thursday
+**Growth** — Consistency beats intensity. 1% better each day compounds into a different person.
+
+> **Today:** Do one small thing today that future you will thank you for.
