@@ -161,3 +161,8 @@ One thought and one small action for each day.
 **Growth** — Consistency beats intensity. 1% better each day compounds into a different person.
 
 > **Today:** Do one small thing today that future you will thank you for.
+
+### 2026-11-27 · Friday
+**Work** — Write it down. Your memory is for ideas, not for storage.
+
+> **Today:** Note every task in one place today. Nothing lives only in your head.
