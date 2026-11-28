@@ -166,3 +166,8 @@ One thought and one small action for each day.
 **Work** — Write it down. Your memory is for ideas, not for storage.
 
 > **Today:** Note every task in one place today. Nothing lives only in your head.
+
+### 2026-11-28 · Saturday
+**Mindset** — Confidence comes from keeping small promises to yourself.
+
+> **Today:** Make one small promise to yourself today and keep it.
