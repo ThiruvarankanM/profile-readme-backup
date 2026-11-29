@@ -171,3 +171,8 @@ One thought and one small action for each day.
 **Mindset** — Confidence comes from keeping small promises to yourself.
 
 > **Today:** Make one small promise to yourself today and keep it.
+
+### 2026-11-29 · Sunday
+**Health** — Eating heavy at lunch is choosing a slow afternoon.
+
+> **Today:** Eat light at lunch and notice your energy at 3 PM.
