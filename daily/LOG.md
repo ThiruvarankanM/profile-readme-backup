@@ -176,3 +176,8 @@ One thought and one small action for each day.
 **Health** — Eating heavy at lunch is choosing a slow afternoon.
 
 > **Today:** Eat light at lunch and notice your energy at 3 PM.
+
+### 2026-11-30 · Monday
+**Money** — Earning more matters, but not wasting is faster.
+
+> **Today:** Cancel one subscription you don't use.
