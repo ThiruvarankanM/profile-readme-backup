@@ -181,3 +181,8 @@ One thought and one small action for each day.
 **Money** — Earning more matters, but not wasting is faster.
 
 > **Today:** Cancel one subscription you don't use.
+
+### 2026-12-02 · Wednesday
+**Focus** — Plan tomorrow tonight. You'll start the morning with direction instead of decisions.
+
+> **Today:** Before you sleep, write tomorrow's top 3 tasks.
