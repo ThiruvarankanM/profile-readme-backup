@@ -186,3 +186,8 @@ One thought and one small action for each day.
 **Focus** — Plan tomorrow tonight. You'll start the morning with direction instead of decisions.
 
 > **Today:** Before you sleep, write tomorrow's top 3 tasks.
+
+### 2026-12-03 · Thursday
+**Growth** — Curiosity is a superpower. Ask "why" one more time than others do.
+
+> **Today:** Dig one level deeper into something you use every day.
