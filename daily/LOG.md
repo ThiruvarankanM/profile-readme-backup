@@ -191,3 +191,8 @@ One thought and one small action for each day.
 **Growth** — Curiosity is a superpower. Ask "why" one more time than others do.
 
 > **Today:** Dig one level deeper into something you use every day.
+
+### 2026-12-04 · Friday
+**Work** — Your reputation is built in small moments: on time, prepared, kind.
+
+> **Today:** Be 5 minutes early to everything today.
