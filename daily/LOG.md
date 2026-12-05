@@ -196,3 +196,8 @@ One thought and one small action for each day.
 **Work** — Your reputation is built in small moments: on time, prepared, kind.
 
 > **Today:** Be 5 minutes early to everything today.
+
+### 2026-12-05 · Saturday
+**Mindset** — Gratitude turns what you have into enough.
+
+> **Today:** Write 3 things you're grateful for right now.
